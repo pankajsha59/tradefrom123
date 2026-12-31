@@ -1,0 +1,55 @@
+brand_name: "TRADE FROM 123"
+handle: "@tradefrom123"
+timezone: "Asia/Kolkata"
+default_location: "India"
+default_location_coords:
+  latitude: 20.5937
+  longitude: 78.9629
+# Optional: set a specific Facebook Place ID if you want to skip dynamic place search.
+default_meta_place_id: ""
+
+drive_root_folder: "TradeFrom123_AutoPost"
+schedule_sheet_name: "TradeFrom123_Schedule"
+
+gemini_model: "gemini-helium"
+gemini_fallback_models:
+  - "gemini-4-hydrogen"
+  - "gemini-3.5-flash-lite"
+
+niche_context: >-
+  Indian stock market trading and investing education, specializing in IPO
+  allotments, Fibonacci swing setups, F&O education, breakout frameworks, and
+  custom stock screening.
+
+disclaimer: >-
+  Disclaimer: I am not a SEBI-registered investment advisor. This video is
+  strictly for educational and informational purposes only and does not
+  constitute financial or investment advice. Trading and investing in the stock
+  market involve significant risk. Please do your own research and consult a
+  registered financial advisor before making any investment decisions.
+
+short_disclaimer: >-
+  Disclaimer: Educational purposes only — not SEBI-registered financial or
+  investment advice. Stock market investments involve market risk.
+
+youtube:
+  category_id: "27"  # Education
+  default_language: "en"
+  default_privacy: "public"
+  shorts_max_seconds: 180
+  add_shorts_tag: true
+
+facebook:
+  reels_max_seconds: 90
+  # Meta Reels API has had intermittent issues with native video_state=SCHEDULED.
+  # Keeping false publishes Reels via the 15-min GitHub Actions cron at scheduled time.
+  native_schedule_reels: false
+  native_schedule_videos: true
+
+instagram:
+  share_to_feed: true
+  max_hashtags: 15
+
+# Cron runs every 15 minutes; publish IG/FB slightly early within this window.
+schedule_grace_minutes: 5
+max_retries_per_video: 3
