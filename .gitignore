@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+client_secret*.json
+token*.json
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+tmp/
+dist/
+build/
